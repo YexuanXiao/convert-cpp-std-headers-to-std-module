@@ -1,7 +1,7 @@
 /*
- * Generated at: 2026-10-08 05:18:52 UTC
- * GCC commit: 13ecbd80dbfce33f443950c593c9c6be0766f410
- * LLVM commit: 6a5b8dc0dedf192fe203c9a4fc79ed61bbb9fac4
+ * Generated at: 2026-12-06 06:39:19 UTC
+ * GCC commit: fe2538e809c20cf7945fcf9cc4fb340b7a4e66b4
+ * LLVM commit: 369509affcce99a137dd0f966b3e2d5cf0e6db12
  */
 
 #ifndef _GLIBCXX_CCOMPLEX
@@ -588,6 +588,9 @@
 #endif
 #ifndef _LIBCPP_RATIO
 #define _LIBCPP_RATIO
+#endif
+#ifndef _LIBCPP_RCU
+#define _LIBCPP_RCU
 #endif
 #ifndef _LIBCPP_REGEX
 #define _LIBCPP_REGEX
